@@ -14,6 +14,18 @@ public class Student {
         return marks;
     }
 
+    public String grade() {
+        if (marks >= 95) {
+            return "A";
+        } else if (marks >= 80) {
+            return "B";
+        } else if (marks >= 70) {
+            return "C";
+        } else {
+            return "F";
+        }
+    }
+
     public String getName() {
         return name;
     }
